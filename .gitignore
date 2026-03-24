@@ -1,0 +1,43 @@
+# Build directories
+/build/
+/cmake-build-*/
+
+# CMake generated files
+/CMakeFiles/
+/CMakeCache.txt
+/cmake_install.cmake
+/compile_commands.json
+/Makefile
+
+# Visual Studio
+/.vs/
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.vc.db
+*.opendb
+*.ilk
+*.idb
+
+# JetBrains IDEs
+/.idea/
+*.iml
+
+# Build outputs
+*.exe
+*.out
+*.obj
+*.o
+*.a
+*.lib
+*.dll
+*.so
+*.dylib
+*.exp
+*.pdb
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
